@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Coke 1.5L", "price": 75 },
+  { "id": 2, "name": "Sprite 1.5L", "price": 75 },
+  { "id": 3, "name": "Piattos Cheese", "price": 25 },
+  { "id": 4, "name": "Nova Chips", "price": 25 },
+  { "id": 5, "name": "Lucky Me Pancit Canton", "price": 17 },
+  { "id": 6, "name": "Argentina Corned Beef", "price": 42 },
+  { "id": 7, "name": "Safeguard Soap", "price": 20 },
+  { "id": 8, "name": "Head & Shoulders Sachet", "price": 7 },
+  { "id": 9, "name": "Bear Brand 33g", "price": 12 },
+  { "id": 10, "name": "Milo 22g", "price": 12 }
+]
